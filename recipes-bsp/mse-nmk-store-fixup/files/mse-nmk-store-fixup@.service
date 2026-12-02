@@ -1,7 +1,7 @@
 [Unit]
 Description=MSE102x NMK Store Fixup
 After=csom-mse102x-fixup@%i.service
-Before=mse-fw-update@%i.service everest.service
+Before=csom-mse102x-fw-update@%i.service everest.service
 
 [Service]
 Type=oneshot
